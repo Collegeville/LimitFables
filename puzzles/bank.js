@@ -3,94 +3,10 @@ window.LIMITFABLES_BANK = {
  "game": "LimitFables",
  "seed": "limitfables-v1",
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-21",
+ "firstDay": "2026-12-10",
  "daily": [
   {
    "id": "li-d-0001",
-   "template": "der-power",
-   "concept": "derivatives",
-   "level": 1,
-   "title": "The power rule",
-   "prompt": "What is the derivative of 2x⁸?",
-   "choices": [
-    "16x⁷",
-    "16x⁸",
-    "2x⁷",
-    "2x⁹/9"
-   ],
-   "answer": 0,
-   "explanation": "Power rule: bring the 8 down and lower the power by one: 2 · 8x⁷ = 16x⁷. 16x⁸: brought the 8 down but kept the power. 2x⁷: lowered the power but dropped the 8. 2x⁹/9: integrated instead of differentiating.",
-   "moral": "Power rule: d/dx xⁿ = n·xⁿ⁻¹.",
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "size": 1
-   },
-   "difficulty": 2.75,
-   "seed": "limitfables-v1:w0-1:0",
-   "capstone": false,
-   "date": "2026-12-21",
-   "serial": 1,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "li-d-0002",
-   "template": "lim-plug",
-   "concept": "limits",
-   "level": 1,
-   "title": "A plain limit",
-   "prompt": "What is the limit of (x² + 2)/(x + 6) as x → 3?",
-   "choices": [
-    "It doesn't exist: x never reaches 3",
-    "3",
-    "11",
-    "11/9"
-   ],
-   "answer": 3,
-   "explanation": "The function is continuous at x = 3: the bottom is 9, not 0. So just put x = 3 in: 11/9 = 11/9. “It doesn't exist: x never reaches 3”: a limit asks what the values approach, and here they approach the value at the point. 3: gave the number x approaches, not the value the function approaches. 11: put the number into the top and forgot the bottom.",
-   "moral": "Where a function is continuous, the limit is just its value.",
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "size": 2
-   },
-   "difficulty": 3,
-   "seed": "limitfables-v1:w0-0:0",
-   "capstone": false,
-   "date": "2026-12-22",
-   "serial": 2,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "li-d-0003",
-   "template": "int-negative-power",
-   "concept": "integrals",
-   "level": 2,
-   "title": "A negative power",
-   "prompt": "What is ∫ 3/x⁴ dx?",
-   "choices": [
-    "−3/(5x⁵) + C",
-    "−12/x⁵ + C",
-    "−1/x³ + C",
-    "3ln(x⁴) + C"
-   ],
-   "answer": 2,
-   "explanation": "Write it as 3x⁻⁴ and reverse the power rule: raise the power to −3, then divide by −3: −1/x³ + C. −3/(5x⁵) + C: moved the power the wrong way: −4 + 1 is −3, not −5. −12/x⁵ + C: differentiated instead of integrating. 3ln(x⁴) + C: used ln for every 1/something; ln is only for 1/x.",
-   "moral": "Reverse the power rule: raise the power, then divide by the new power.",
-   "difficultyInputs": {
-    "level": 2,
-    "steps": 2,
-    "size": 1
-   },
-   "difficulty": 5.25,
-   "seed": "limitfables-v1:w0-2:0",
-   "capstone": false,
-   "date": "2026-12-23",
-   "serial": 3,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "li-d-0004",
    "template": "app-area-between",
    "concept": "applications",
    "level": 2,
@@ -113,12 +29,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 6,
    "seed": "limitfables-v1:w0-3:0",
    "capstone": false,
-   "date": "2026-12-24",
-   "serial": 4,
-   "puzzleVersion": 1
+   "date": "2026-12-10",
+   "serial": 1,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0005",
+   "id": "li-d-0002",
    "template": "ser-harmonic",
    "concept": "series",
    "level": 3,
@@ -141,12 +57,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "limitfables-v1:w0-4:0",
    "capstone": false,
-   "date": "2026-12-25",
-   "serial": 5,
-   "puzzleVersion": 1
+   "date": "2026-12-11",
+   "serial": 2,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0006",
+   "id": "li-d-0003",
    "template": "lim-infinity",
    "concept": "limits",
    "level": 3,
@@ -169,12 +85,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.75,
    "seed": "limitfables-v1:w0-5:0",
    "capstone": false,
-   "date": "2026-12-26",
-   "serial": 6,
-   "puzzleVersion": 1
+   "date": "2026-12-12",
+   "serial": 3,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0007",
+   "id": "li-d-0004",
    "template": "cap-tangent-line",
    "concept": "mixed",
    "level": "capstone",
@@ -197,12 +113,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "limitfables-v1:w0-cap:0",
    "capstone": true,
-   "date": "2026-12-27",
-   "serial": 7,
-   "puzzleVersion": 1
+   "date": "2026-12-13",
+   "serial": 4,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0008",
+   "id": "li-d-0005",
    "template": "lim-recip",
    "concept": "limits",
    "level": 1,
@@ -225,12 +141,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "limitfables-v1:w1-0:0",
    "capstone": false,
-   "date": "2026-12-28",
-   "serial": 8,
-   "puzzleVersion": 1
+   "date": "2026-12-14",
+   "serial": 5,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0009",
+   "id": "li-d-0006",
    "template": "der-poly",
    "concept": "derivatives",
    "level": 1,
@@ -253,12 +169,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "limitfables-v1:w1-1:0",
    "capstone": false,
-   "date": "2026-12-29",
-   "serial": 9,
-   "puzzleVersion": 1
+   "date": "2026-12-15",
+   "serial": 6,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0010",
+   "id": "li-d-0007",
    "template": "int-bounds",
    "concept": "integrals",
    "level": 2,
@@ -281,12 +197,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "limitfables-v1:w1-2:0",
    "capstone": false,
-   "date": "2026-12-30",
-   "serial": 10,
-   "puzzleVersion": 1
+   "date": "2026-12-16",
+   "serial": 7,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0011",
+   "id": "li-d-0008",
    "template": "app-max-product",
    "concept": "applications",
    "level": 2,
@@ -309,12 +225,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "limitfables-v1:w1-3:0",
    "capstone": false,
-   "date": "2026-12-31",
-   "serial": 11,
-   "puzzleVersion": 1
+   "date": "2026-12-17",
+   "serial": 8,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0012",
+   "id": "li-d-0009",
    "template": "ser-start",
    "concept": "series",
    "level": 3,
@@ -337,12 +253,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "limitfables-v1:w1-4:0",
    "capstone": false,
-   "date": "2027-01-01",
-   "serial": 12,
-   "puzzleVersion": 1
+   "date": "2026-12-18",
+   "serial": 9,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0013",
+   "id": "li-d-0010",
    "template": "lim-jump",
    "concept": "limits",
    "level": 3,
@@ -365,12 +281,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "limitfables-v1:w1-5:0",
    "capstone": false,
-   "date": "2027-01-02",
-   "serial": 13,
-   "puzzleVersion": 1
+   "date": "2026-12-19",
+   "serial": 10,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0014",
+   "id": "li-d-0011",
    "template": "cap-ftc",
    "concept": "mixed",
    "level": "capstone",
@@ -393,12 +309,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "limitfables-v1:w1-cap:0",
    "capstone": true,
-   "date": "2027-01-03",
-   "serial": 14,
-   "puzzleVersion": 1
+   "date": "2026-12-20",
+   "serial": 11,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0015",
+   "id": "li-d-0012",
    "template": "int-plus-c",
    "concept": "integrals",
    "level": 1,
@@ -421,12 +337,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "limitfables-v1:w2-0:0",
    "capstone": false,
-   "date": "2027-01-04",
-   "serial": 15,
-   "puzzleVersion": 1
+   "date": "2026-12-21",
+   "serial": 12,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0016",
+   "id": "li-d-0013",
    "template": "app-tangent",
    "concept": "applications",
    "level": 1,
@@ -449,12 +365,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "limitfables-v1:w2-1:1",
    "capstone": false,
-   "date": "2027-01-05",
-   "serial": 16,
-   "puzzleVersion": 1
+   "date": "2026-12-22",
+   "serial": 13,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0017",
+   "id": "li-d-0014",
    "template": "der-chain-trig",
    "concept": "derivatives",
    "level": 2,
@@ -477,12 +393,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "limitfables-v1:w2-3:0",
    "capstone": false,
-   "date": "2027-01-06",
-   "serial": 17,
-   "puzzleVersion": 1
+   "date": "2026-12-23",
+   "serial": 14,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0018",
+   "id": "li-d-0015",
    "template": "lim-factor",
    "concept": "limits",
    "level": 2,
@@ -505,12 +421,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "limitfables-v1:w2-2:1",
    "capstone": false,
-   "date": "2027-01-07",
-   "serial": 18,
-   "puzzleVersion": 1
+   "date": "2026-12-24",
+   "serial": 15,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0019",
+   "id": "li-d-0016",
    "template": "der-chain-power",
    "concept": "derivatives",
    "level": 3,
@@ -533,12 +449,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "limitfables-v1:w2-5:0",
    "capstone": false,
-   "date": "2027-01-08",
-   "serial": 19,
-   "puzzleVersion": 1
+   "date": "2026-12-25",
+   "serial": 16,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0020",
+   "id": "li-d-0017",
    "template": "ser-telescope",
    "concept": "series",
    "level": 3,
@@ -561,12 +477,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 8,
    "seed": "limitfables-v1:w2-4:0",
    "capstone": false,
-   "date": "2027-01-09",
-   "serial": 20,
-   "puzzleVersion": 1
+   "date": "2026-12-26",
+   "serial": 17,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0021",
+   "id": "li-d-0018",
    "template": "cap-difference-quotient",
    "concept": "mixed",
    "level": "capstone",
@@ -589,12 +505,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.5,
    "seed": "limitfables-v1:w2-cap:0",
    "capstone": true,
-   "date": "2027-01-10",
-   "serial": 21,
-   "puzzleVersion": 1
+   "date": "2026-12-27",
+   "serial": 18,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0022",
+   "id": "li-d-0019",
    "template": "int-triangle",
    "concept": "integrals",
    "level": 1,
@@ -617,12 +533,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "limitfables-v1:w3-0:1",
    "capstone": false,
-   "date": "2027-01-11",
-   "serial": 22,
-   "puzzleVersion": 1
+   "date": "2026-12-28",
+   "serial": 19,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0023",
+   "id": "li-d-0020",
    "template": "app-velocity",
    "concept": "applications",
    "level": 1,
@@ -645,12 +561,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3,
    "seed": "limitfables-v1:w3-1:0",
    "capstone": false,
-   "date": "2027-01-12",
-   "serial": 23,
-   "puzzleVersion": 1
+   "date": "2026-12-29",
+   "serial": 20,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0024",
+   "id": "li-d-0021",
    "template": "der-exp",
    "concept": "derivatives",
    "level": 2,
@@ -673,12 +589,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "limitfables-v1:w3-3:0",
    "capstone": false,
-   "date": "2027-01-13",
-   "serial": 24,
-   "puzzleVersion": 1
+   "date": "2026-12-30",
+   "serial": 21,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0025",
+   "id": "li-d-0022",
    "template": "lim-sin",
    "concept": "limits",
    "level": 2,
@@ -701,12 +617,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "limitfables-v1:w3-2:0",
    "capstone": false,
-   "date": "2027-01-14",
-   "serial": 25,
-   "puzzleVersion": 1
+   "date": "2026-12-31",
+   "serial": 22,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0026",
+   "id": "li-d-0023",
    "template": "int-reverse-exp",
    "concept": "integrals",
    "level": 3,
@@ -729,12 +645,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "limitfables-v1:w3-5:0",
    "capstone": false,
-   "date": "2027-01-15",
-   "serial": 26,
-   "puzzleVersion": 1
+   "date": "2027-01-01",
+   "serial": 23,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0027",
+   "id": "li-d-0024",
    "template": "der-quotient",
    "concept": "derivatives",
    "level": 3,
@@ -757,12 +673,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 8,
    "seed": "limitfables-v1:w3-4:0",
    "capstone": false,
-   "date": "2027-01-16",
-   "serial": 27,
-   "puzzleVersion": 1
+   "date": "2027-01-02",
+   "serial": 24,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0028",
+   "id": "li-d-0025",
    "template": "cap-improper",
    "concept": "mixed",
    "level": "capstone",
@@ -785,12 +701,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.5,
    "seed": "limitfables-v1:w3-cap:0",
    "capstone": true,
-   "date": "2027-01-17",
-   "serial": 28,
-   "puzzleVersion": 1
+   "date": "2027-01-03",
+   "serial": 25,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0029",
+   "id": "li-d-0026",
    "template": "ser-geometric",
    "concept": "series",
    "level": 1,
@@ -813,12 +729,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3,
    "seed": "limitfables-v1:w4-0:0",
    "capstone": false,
-   "date": "2027-01-18",
-   "serial": 29,
-   "puzzleVersion": 1
+   "date": "2027-01-04",
+   "serial": 26,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0030",
+   "id": "li-d-0027",
    "template": "ser-partial",
    "concept": "series",
    "level": 1,
@@ -841,12 +757,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3,
    "seed": "limitfables-v1:w4-1:0",
    "capstone": false,
-   "date": "2027-01-19",
-   "serial": 30,
-   "puzzleVersion": 1
+   "date": "2027-01-05",
+   "serial": 27,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0031",
+   "id": "li-d-0028",
    "template": "der-ln",
    "concept": "derivatives",
    "level": 2,
@@ -869,12 +785,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "limitfables-v1:w4-2:0",
    "capstone": false,
-   "date": "2027-01-20",
-   "serial": 31,
-   "puzzleVersion": 1
+   "date": "2027-01-06",
+   "serial": 28,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0032",
+   "id": "li-d-0029",
    "template": "int-reverse-trig",
    "concept": "integrals",
    "level": 2,
@@ -897,12 +813,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "limitfables-v1:w4-3:0",
    "capstone": false,
-   "date": "2027-01-21",
-   "serial": 32,
-   "puzzleVersion": 1
+   "date": "2027-01-07",
+   "serial": 29,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0033",
+   "id": "li-d-0030",
    "template": "app-wall",
    "concept": "applications",
    "level": 3,
@@ -925,12 +841,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 8,
    "seed": "limitfables-v1:w4-4:0",
    "capstone": false,
-   "date": "2027-01-22",
-   "serial": 33,
-   "puzzleVersion": 1
+   "date": "2027-01-08",
+   "serial": 30,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0034",
+   "id": "li-d-0031",
    "template": "int-signed",
    "concept": "integrals",
    "level": 3,
@@ -953,12 +869,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 8,
    "seed": "limitfables-v1:w4-5:0",
    "capstone": false,
-   "date": "2027-01-23",
-   "serial": 34,
-   "puzzleVersion": 1
+   "date": "2027-01-09",
+   "serial": 31,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0035",
+   "id": "li-d-0032",
    "template": "cap-min-sum",
    "concept": "mixed",
    "level": "capstone",
@@ -981,12 +897,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.5,
    "seed": "limitfables-v1:w4-cap:0",
    "capstone": true,
-   "date": "2027-01-24",
-   "serial": 35,
-   "puzzleVersion": 1
+   "date": "2027-01-10",
+   "serial": 32,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0036",
+   "id": "li-d-0033",
    "template": "der-power",
    "concept": "derivatives",
    "level": 1,
@@ -1009,12 +925,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "limitfables-v1:w5-1:0",
    "capstone": false,
-   "date": "2027-01-25",
-   "serial": 36,
-   "puzzleVersion": 1
+   "date": "2027-01-11",
+   "serial": 33,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0037",
+   "id": "li-d-0034",
    "template": "lim-plug",
    "concept": "limits",
    "level": 1,
@@ -1037,12 +953,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3,
    "seed": "limitfables-v1:w5-0:0",
    "capstone": false,
-   "date": "2027-01-26",
-   "serial": 37,
-   "puzzleVersion": 1
+   "date": "2027-01-12",
+   "serial": 34,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0038",
+   "id": "li-d-0035",
    "template": "int-negative-power",
    "concept": "integrals",
    "level": 2,
@@ -1065,12 +981,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "limitfables-v1:w5-3:0",
    "capstone": false,
-   "date": "2027-01-27",
-   "serial": 38,
-   "puzzleVersion": 1
+   "date": "2027-01-13",
+   "serial": 35,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0039",
+   "id": "li-d-0036",
    "template": "ser-diverge",
    "concept": "series",
    "level": 2,
@@ -1093,12 +1009,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "limitfables-v1:w5-2:0",
    "capstone": false,
-   "date": "2027-01-28",
-   "serial": 39,
-   "puzzleVersion": 1
+   "date": "2027-01-14",
+   "serial": 36,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0040",
+   "id": "li-d-0037",
    "template": "lim-infinity",
    "concept": "limits",
    "level": 3,
@@ -1121,12 +1037,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.75,
    "seed": "limitfables-v1:w5-5:0",
    "capstone": false,
-   "date": "2027-01-29",
-   "serial": 40,
-   "puzzleVersion": 1
+   "date": "2027-01-15",
+   "serial": 37,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0041",
+   "id": "li-d-0038",
    "template": "app-rates",
    "concept": "applications",
    "level": 3,
@@ -1149,12 +1065,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 8,
    "seed": "limitfables-v1:w5-4:1",
    "capstone": false,
-   "date": "2027-01-30",
-   "serial": 41,
-   "puzzleVersion": 1
+   "date": "2027-01-16",
+   "serial": 38,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0042",
+   "id": "li-d-0039",
    "template": "cap-tangent-line",
    "concept": "mixed",
    "level": "capstone",
@@ -1177,12 +1093,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "limitfables-v1:w5-cap:0",
    "capstone": true,
-   "date": "2027-01-31",
-   "serial": 42,
-   "puzzleVersion": 1
+   "date": "2027-01-17",
+   "serial": 39,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0043",
+   "id": "li-d-0040",
    "template": "lim-recip",
    "concept": "limits",
    "level": 1,
@@ -1205,12 +1121,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "limitfables-v1:w6-0:0",
    "capstone": false,
-   "date": "2027-02-01",
-   "serial": 43,
-   "puzzleVersion": 1
+   "date": "2027-01-18",
+   "serial": 40,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0044",
+   "id": "li-d-0041",
    "template": "der-poly",
    "concept": "derivatives",
    "level": 1,
@@ -1233,12 +1149,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "limitfables-v1:w6-1:0",
    "capstone": false,
-   "date": "2027-02-02",
-   "serial": 44,
-   "puzzleVersion": 1
+   "date": "2027-01-19",
+   "serial": 41,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0045",
+   "id": "li-d-0042",
    "template": "ser-repeating",
    "concept": "series",
    "level": 2,
@@ -1261,12 +1177,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "limitfables-v1:w6-2:0",
    "capstone": false,
-   "date": "2027-02-03",
-   "serial": 45,
-   "puzzleVersion": 1
+   "date": "2027-01-20",
+   "serial": 42,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0046",
+   "id": "li-d-0043",
    "template": "app-area-between",
    "concept": "applications",
    "level": 2,
@@ -1289,12 +1205,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 6,
    "seed": "limitfables-v1:w6-3:0",
    "capstone": false,
-   "date": "2027-02-04",
-   "serial": 46,
-   "puzzleVersion": 1
+   "date": "2027-01-21",
+   "serial": 43,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0047",
+   "id": "li-d-0044",
    "template": "ser-harmonic",
    "concept": "series",
    "level": 3,
@@ -1317,12 +1233,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "limitfables-v1:w6-4:0",
    "capstone": false,
-   "date": "2027-02-05",
-   "serial": 47,
-   "puzzleVersion": 1
+   "date": "2027-01-22",
+   "serial": 44,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0048",
+   "id": "li-d-0045",
    "template": "lim-jump",
    "concept": "limits",
    "level": 3,
@@ -1345,12 +1261,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "limitfables-v1:w6-5:0",
    "capstone": false,
-   "date": "2027-02-06",
-   "serial": 48,
-   "puzzleVersion": 1
+   "date": "2027-01-23",
+   "serial": 45,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0049",
+   "id": "li-d-0046",
    "template": "cap-ftc",
    "concept": "mixed",
    "level": "capstone",
@@ -1373,12 +1289,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "limitfables-v1:w6-cap:0",
    "capstone": true,
-   "date": "2027-02-07",
-   "serial": 49,
-   "puzzleVersion": 1
+   "date": "2027-01-24",
+   "serial": 46,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0050",
+   "id": "li-d-0047",
    "template": "int-plus-c",
    "concept": "integrals",
    "level": 1,
@@ -1401,12 +1317,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "limitfables-v1:w7-0:0",
    "capstone": false,
-   "date": "2027-02-08",
-   "serial": 50,
-   "puzzleVersion": 1
+   "date": "2027-01-25",
+   "serial": 47,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0051",
+   "id": "li-d-0048",
    "template": "app-tangent",
    "concept": "applications",
    "level": 1,
@@ -1429,12 +1345,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "limitfables-v1:w7-1:2",
    "capstone": false,
-   "date": "2027-02-09",
-   "serial": 51,
-   "puzzleVersion": 1
+   "date": "2027-01-26",
+   "serial": 48,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0052",
+   "id": "li-d-0049",
    "template": "der-product",
    "concept": "derivatives",
    "level": 2,
@@ -1457,12 +1373,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "limitfables-v1:w7-2:0",
    "capstone": false,
-   "date": "2027-02-10",
-   "serial": 52,
-   "puzzleVersion": 1
+   "date": "2027-01-27",
+   "serial": 49,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0053",
+   "id": "li-d-0050",
    "template": "lim-factor",
    "concept": "limits",
    "level": 2,
@@ -1485,12 +1401,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "limitfables-v1:w7-3:1",
    "capstone": false,
-   "date": "2027-02-11",
-   "serial": 53,
-   "puzzleVersion": 1
+   "date": "2027-01-28",
+   "serial": 50,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0054",
+   "id": "li-d-0051",
    "template": "ser-start",
    "concept": "series",
    "level": 3,
@@ -1513,12 +1429,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "limitfables-v1:w7-4:0",
    "capstone": false,
-   "date": "2027-02-12",
-   "serial": 54,
-   "puzzleVersion": 1
+   "date": "2027-01-29",
+   "serial": 51,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0055",
+   "id": "li-d-0052",
    "template": "der-chain-power",
    "concept": "derivatives",
    "level": 3,
@@ -1541,12 +1457,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "limitfables-v1:w7-5:0",
    "capstone": false,
-   "date": "2027-02-13",
-   "serial": 55,
-   "puzzleVersion": 1
+   "date": "2027-01-30",
+   "serial": 52,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0056",
+   "id": "li-d-0053",
    "template": "cap-difference-quotient",
    "concept": "mixed",
    "level": "capstone",
@@ -1569,12 +1485,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.5,
    "seed": "limitfables-v1:w7-cap:0",
    "capstone": true,
-   "date": "2027-02-14",
-   "serial": 56,
-   "puzzleVersion": 1
+   "date": "2027-01-31",
+   "serial": 53,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0057",
+   "id": "li-d-0054",
    "template": "int-triangle",
    "concept": "integrals",
    "level": 1,
@@ -1597,12 +1513,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "limitfables-v1:w8-0:0",
    "capstone": false,
-   "date": "2027-02-15",
-   "serial": 57,
-   "puzzleVersion": 1
+   "date": "2027-02-01",
+   "serial": 54,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0058",
+   "id": "li-d-0055",
    "template": "app-velocity",
    "concept": "applications",
    "level": 1,
@@ -1625,12 +1541,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3,
    "seed": "limitfables-v1:w8-1:0",
    "capstone": false,
-   "date": "2027-02-16",
-   "serial": 58,
-   "puzzleVersion": 1
+   "date": "2027-02-02",
+   "serial": 55,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0059",
+   "id": "li-d-0056",
    "template": "der-chain-trig",
    "concept": "derivatives",
    "level": 2,
@@ -1653,12 +1569,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "limitfables-v1:w8-2:0",
    "capstone": false,
-   "date": "2027-02-17",
-   "serial": 59,
-   "puzzleVersion": 1
+   "date": "2027-02-03",
+   "serial": 56,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0060",
+   "id": "li-d-0057",
    "template": "lim-sin",
    "concept": "limits",
    "level": 2,
@@ -1681,12 +1597,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "limitfables-v1:w8-3:0",
    "capstone": false,
-   "date": "2027-02-18",
-   "serial": 60,
-   "puzzleVersion": 1
+   "date": "2027-02-04",
+   "serial": 57,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0061",
+   "id": "li-d-0058",
    "template": "ser-telescope",
    "concept": "series",
    "level": 3,
@@ -1709,12 +1625,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 8,
    "seed": "limitfables-v1:w8-4:0",
    "capstone": false,
-   "date": "2027-02-19",
-   "serial": 61,
-   "puzzleVersion": 1
+   "date": "2027-02-05",
+   "serial": 58,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0062",
+   "id": "li-d-0059",
    "template": "der-quotient",
    "concept": "derivatives",
    "level": 3,
@@ -1737,12 +1653,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 8,
    "seed": "limitfables-v1:w8-5:2",
    "capstone": false,
-   "date": "2027-02-20",
-   "serial": 62,
-   "puzzleVersion": 1
+   "date": "2027-02-06",
+   "serial": 59,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0063",
+   "id": "li-d-0060",
    "template": "cap-improper",
    "concept": "mixed",
    "level": "capstone",
@@ -1765,12 +1681,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.5,
    "seed": "limitfables-v1:w8-cap:0",
    "capstone": true,
-   "date": "2027-02-21",
-   "serial": 63,
-   "puzzleVersion": 1
+   "date": "2027-02-07",
+   "serial": 60,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0064",
+   "id": "li-d-0061",
    "template": "ser-geometric",
    "concept": "series",
    "level": 1,
@@ -1793,12 +1709,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3,
    "seed": "limitfables-v1:w9-0:0",
    "capstone": false,
-   "date": "2027-02-22",
-   "serial": 64,
-   "puzzleVersion": 1
+   "date": "2027-02-08",
+   "serial": 61,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0065",
+   "id": "li-d-0062",
    "template": "ser-partial",
    "concept": "series",
    "level": 1,
@@ -1821,12 +1737,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3,
    "seed": "limitfables-v1:w9-1:0",
    "capstone": false,
-   "date": "2027-02-23",
-   "serial": 65,
-   "puzzleVersion": 1
+   "date": "2027-02-09",
+   "serial": 62,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0066",
+   "id": "li-d-0063",
    "template": "int-bounds",
    "concept": "integrals",
    "level": 2,
@@ -1849,12 +1765,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "limitfables-v1:w9-2:0",
    "capstone": false,
-   "date": "2027-02-24",
-   "serial": 66,
-   "puzzleVersion": 1
+   "date": "2027-02-10",
+   "serial": 63,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0067",
+   "id": "li-d-0064",
    "template": "app-max-product",
    "concept": "applications",
    "level": 2,
@@ -1877,12 +1793,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "limitfables-v1:w9-3:2",
    "capstone": false,
-   "date": "2027-02-25",
-   "serial": 67,
-   "puzzleVersion": 1
+   "date": "2027-02-11",
+   "serial": 64,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0068",
+   "id": "li-d-0065",
    "template": "int-reverse-exp",
    "concept": "integrals",
    "level": 3,
@@ -1905,12 +1821,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "limitfables-v1:w9-4:0",
    "capstone": false,
-   "date": "2027-02-26",
-   "serial": 68,
-   "puzzleVersion": 1
+   "date": "2027-02-12",
+   "serial": 65,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0069",
+   "id": "li-d-0066",
    "template": "int-signed",
    "concept": "integrals",
    "level": 3,
@@ -1933,12 +1849,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 8,
    "seed": "limitfables-v1:w9-5:1",
    "capstone": false,
-   "date": "2027-02-27",
-   "serial": 69,
-   "puzzleVersion": 1
+   "date": "2027-02-13",
+   "serial": 66,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0070",
+   "id": "li-d-0067",
    "template": "cap-min-sum",
    "concept": "mixed",
    "level": "capstone",
@@ -1961,12 +1877,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.5,
    "seed": "limitfables-v1:w9-cap:0",
    "capstone": true,
-   "date": "2027-02-28",
-   "serial": 70,
-   "puzzleVersion": 1
+   "date": "2027-02-14",
+   "serial": 67,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0071",
+   "id": "li-d-0068",
    "template": "der-power",
    "concept": "derivatives",
    "level": 1,
@@ -1989,12 +1905,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "limitfables-v1:w10-1:1",
    "capstone": false,
-   "date": "2027-03-01",
-   "serial": 71,
-   "puzzleVersion": 1
+   "date": "2027-02-15",
+   "serial": 68,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0072",
+   "id": "li-d-0069",
    "template": "lim-plug",
    "concept": "limits",
    "level": 1,
@@ -2017,12 +1933,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3,
    "seed": "limitfables-v1:w10-0:0",
    "capstone": false,
-   "date": "2027-03-02",
-   "serial": 72,
-   "puzzleVersion": 1
+   "date": "2027-02-16",
+   "serial": 69,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0073",
+   "id": "li-d-0070",
    "template": "int-reverse-trig",
    "concept": "integrals",
    "level": 2,
@@ -2045,12 +1961,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "limitfables-v1:w10-2:0",
    "capstone": false,
-   "date": "2027-03-03",
-   "serial": 73,
-   "puzzleVersion": 1
+   "date": "2027-02-17",
+   "serial": 70,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0074",
+   "id": "li-d-0071",
    "template": "ser-diverge",
    "concept": "series",
    "level": 2,
@@ -2073,12 +1989,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "limitfables-v1:w10-3:0",
    "capstone": false,
-   "date": "2027-03-04",
-   "serial": 74,
-   "puzzleVersion": 1
+   "date": "2027-02-18",
+   "serial": 71,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0075",
+   "id": "li-d-0072",
    "template": "lim-infinity",
    "concept": "limits",
    "level": 3,
@@ -2101,12 +2017,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.75,
    "seed": "limitfables-v1:w10-5:0",
    "capstone": false,
-   "date": "2027-03-05",
-   "serial": 75,
-   "puzzleVersion": 1
+   "date": "2027-02-19",
+   "serial": 72,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0076",
+   "id": "li-d-0073",
    "template": "app-wall",
    "concept": "applications",
    "level": 3,
@@ -2129,12 +2045,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 8,
    "seed": "limitfables-v1:w10-4:0",
    "capstone": false,
-   "date": "2027-03-06",
-   "serial": 76,
-   "puzzleVersion": 1
+   "date": "2027-02-20",
+   "serial": 73,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0077",
+   "id": "li-d-0074",
    "template": "cap-tangent-line",
    "concept": "mixed",
    "level": "capstone",
@@ -2157,12 +2073,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "limitfables-v1:w10-cap:0",
    "capstone": true,
-   "date": "2027-03-07",
-   "serial": 77,
-   "puzzleVersion": 1
+   "date": "2027-02-21",
+   "serial": 74,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0078",
+   "id": "li-d-0075",
    "template": "lim-recip",
    "concept": "limits",
    "level": 1,
@@ -2185,12 +2101,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "limitfables-v1:w11-0:0",
    "capstone": false,
-   "date": "2027-03-08",
-   "serial": 78,
-   "puzzleVersion": 1
+   "date": "2027-02-22",
+   "serial": 75,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0079",
+   "id": "li-d-0076",
    "template": "der-poly",
    "concept": "derivatives",
    "level": 1,
@@ -2213,12 +2129,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "limitfables-v1:w11-1:0",
    "capstone": false,
-   "date": "2027-03-09",
-   "serial": 79,
-   "puzzleVersion": 1
+   "date": "2027-02-23",
+   "serial": 76,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0080",
+   "id": "li-d-0077",
    "template": "int-negative-power",
    "concept": "integrals",
    "level": 2,
@@ -2241,12 +2157,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "limitfables-v1:w11-2:0",
    "capstone": false,
-   "date": "2027-03-10",
-   "serial": 80,
-   "puzzleVersion": 1
+   "date": "2027-02-24",
+   "serial": 77,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0081",
+   "id": "li-d-0078",
    "template": "app-area-between",
    "concept": "applications",
    "level": 2,
@@ -2269,12 +2185,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 6,
    "seed": "limitfables-v1:w11-3:0",
    "capstone": false,
-   "date": "2027-03-11",
-   "serial": 81,
-   "puzzleVersion": 1
+   "date": "2027-02-25",
+   "serial": 78,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0082",
+   "id": "li-d-0079",
    "template": "ser-harmonic",
    "concept": "series",
    "level": 3,
@@ -2297,12 +2213,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "limitfables-v1:w11-4:0",
    "capstone": false,
-   "date": "2027-03-12",
-   "serial": 82,
-   "puzzleVersion": 1
+   "date": "2027-02-26",
+   "serial": 79,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0083",
+   "id": "li-d-0080",
    "template": "app-rates",
    "concept": "applications",
    "level": 3,
@@ -2325,12 +2241,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 8,
    "seed": "limitfables-v1:w11-5:2",
    "capstone": false,
-   "date": "2027-03-13",
-   "serial": 83,
-   "puzzleVersion": 1
+   "date": "2027-02-27",
+   "serial": 80,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0084",
+   "id": "li-d-0081",
    "template": "cap-ftc",
    "concept": "mixed",
    "level": "capstone",
@@ -2353,12 +2269,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.75,
    "seed": "limitfables-v1:w11-cap:0",
    "capstone": true,
-   "date": "2027-03-14",
-   "serial": 84,
-   "puzzleVersion": 1
+   "date": "2027-02-28",
+   "serial": 81,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0085",
+   "id": "li-d-0082",
    "template": "int-plus-c",
    "concept": "integrals",
    "level": 1,
@@ -2381,12 +2297,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "limitfables-v1:w12-0:0",
    "capstone": false,
-   "date": "2027-03-15",
-   "serial": 85,
-   "puzzleVersion": 1
+   "date": "2027-03-01",
+   "serial": 82,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0086",
+   "id": "li-d-0083",
    "template": "app-tangent",
    "concept": "applications",
    "level": 1,
@@ -2409,12 +2325,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "limitfables-v1:w12-1:1",
    "capstone": false,
-   "date": "2027-03-16",
-   "serial": 86,
-   "puzzleVersion": 1
+   "date": "2027-03-02",
+   "serial": 83,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0087",
+   "id": "li-d-0084",
    "template": "der-exp",
    "concept": "derivatives",
    "level": 2,
@@ -2437,12 +2353,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "limitfables-v1:w12-2:0",
    "capstone": false,
-   "date": "2027-03-17",
-   "serial": 87,
-   "puzzleVersion": 1
+   "date": "2027-03-03",
+   "serial": 84,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0088",
+   "id": "li-d-0085",
    "template": "ser-repeating",
    "concept": "series",
    "level": 2,
@@ -2465,12 +2381,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "limitfables-v1:w12-3:0",
    "capstone": false,
-   "date": "2027-03-18",
-   "serial": 88,
-   "puzzleVersion": 1
+   "date": "2027-03-04",
+   "serial": 85,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0089",
+   "id": "li-d-0086",
    "template": "lim-jump",
    "concept": "limits",
    "level": 3,
@@ -2493,12 +2409,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "limitfables-v1:w12-4:0",
    "capstone": false,
-   "date": "2027-03-19",
-   "serial": 89,
-   "puzzleVersion": 1
+   "date": "2027-03-05",
+   "serial": 86,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0090",
+   "id": "li-d-0087",
    "template": "der-chain-power",
    "concept": "derivatives",
    "level": 3,
@@ -2521,12 +2437,12 @@ window.LIMITFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "limitfables-v1:w12-5:0",
    "capstone": false,
-   "date": "2027-03-20",
-   "serial": 90,
-   "puzzleVersion": 1
+   "date": "2027-03-06",
+   "serial": 87,
+   "puzzleVersion": 2
   },
   {
-   "id": "li-d-0091",
+   "id": "li-d-0088",
    "template": "cap-difference-quotient",
    "concept": "mixed",
    "level": "capstone",
@@ -2549,9 +2465,9 @@ window.LIMITFABLES_BANK = {
    "difficulty": 10.5,
    "seed": "limitfables-v1:w12-cap:0",
    "capstone": true,
-   "date": "2027-03-21",
-   "serial": 91,
-   "puzzleVersion": 1
+   "date": "2027-03-07",
+   "serial": 88,
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
