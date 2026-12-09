@@ -2468,6 +2468,90 @@ window.LIMITFABLES_BANK = {
    "date": "2027-03-07",
    "serial": 88,
    "puzzleVersion": 2
+  },
+  {
+   "id": "li-d-0089",
+   "template": "der-power",
+   "concept": "derivatives",
+   "level": 1,
+   "title": "The power rule",
+   "prompt": "What is the derivative of 2x⁸?",
+   "choices": [
+    "16x⁷",
+    "16x⁸",
+    "2x⁷",
+    "2x⁹/9"
+   ],
+   "answer": 0,
+   "explanation": "Power rule: bring the 8 down and lower the power by one: 2 · 8x⁷ = 16x⁷. 16x⁸: brought the 8 down but kept the power. 2x⁷: lowered the power but dropped the 8. 2x⁹/9: integrated instead of differentiating.",
+   "moral": "Power rule: d/dx xⁿ = n·xⁿ⁻¹.",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "size": 1
+   },
+   "difficulty": 2.75,
+   "seed": "limitfables-v1:w0-1:0",
+   "capstone": false,
+   "date": "2027-03-22",
+   "serial": 89,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "li-d-0090",
+   "template": "lim-plug",
+   "concept": "limits",
+   "level": 1,
+   "title": "A plain limit",
+   "prompt": "What is the limit of (x² + 2)/(x + 6) as x → 3?",
+   "choices": [
+    "It doesn't exist: x never reaches 3",
+    "3",
+    "11",
+    "11/9"
+   ],
+   "answer": 3,
+   "explanation": "The function is continuous at x = 3: the bottom is 9, not 0. So just put x = 3 in: 11/9 = 11/9. “It doesn't exist: x never reaches 3”: a limit asks what the values approach, and here they approach the value at the point. 3: gave the number x approaches, not the value the function approaches. 11: put the number into the top and forgot the bottom.",
+   "moral": "Where a function is continuous, the limit is just its value.",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "size": 2
+   },
+   "difficulty": 3,
+   "seed": "limitfables-v1:w0-0:0",
+   "capstone": false,
+   "date": "2027-03-23",
+   "serial": 90,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "li-d-0091",
+   "template": "int-negative-power",
+   "concept": "integrals",
+   "level": 2,
+   "title": "A negative power",
+   "prompt": "What is ∫ 3/x⁴ dx?",
+   "choices": [
+    "−3/(5x⁵) + C",
+    "−12/x⁵ + C",
+    "−1/x³ + C",
+    "3ln(x⁴) + C"
+   ],
+   "answer": 2,
+   "explanation": "Write it as 3x⁻⁴ and reverse the power rule: raise the power to −3, then divide by −3: −1/x³ + C. −3/(5x⁵) + C: moved the power the wrong way: −4 + 1 is −3, not −5. −12/x⁵ + C: differentiated instead of integrating. 3ln(x⁴) + C: used ln for every 1/something; ln is only for 1/x.",
+   "moral": "Reverse the power rule: raise the power, then divide by the new power.",
+   "difficultyInputs": {
+    "level": 2,
+    "steps": 2,
+    "size": 1
+   },
+   "difficulty": 5.25,
+   "seed": "limitfables-v1:w0-2:0",
+   "capstone": false,
+   "date": "2027-03-31",
+   "serial": 91,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
